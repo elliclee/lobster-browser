@@ -1,0 +1,22 @@
+{
+  "name": "lobster-browser",
+  "version": "1.0.0",
+  "description": "Zero-config browser automation with Playwright - stealth mode, AI vision analysis, persistent login",
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "repository": "https://github.com/yourusername/lobster-browser",
+  "keywords": ["browser", "automation", "playwright", "scraping", "screenshot", "ai-vision"],
+  "entry": "browser-control.js",
+  "commands": {
+    "start": "Start browser instance",
+    "stop": "Stop browser instance", 
+    "navigate": "Navigate to URL",
+    "screenshot": "Take screenshot",
+    "analyze": "AI vision analysis",
+    "snapshot": "Get page snapshot",
+    "status": "Check browser status",
+    "wait": "Wait for element",
+    "click": "Click element",
+    "type": "Type text into element"
+  }
+}

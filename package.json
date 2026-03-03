@@ -1,0 +1,42 @@
+{
+  "name": "lobster-browser",
+  "version": "1.0.0",
+  "description": "Zero-config browser automation tool with Playwright - stealth mode, AI vision analysis, and persistent login support",
+  "main": "browser-control.js",
+  "bin": {
+    "lobster-browser": "./browser-control.js"
+  },
+  "scripts": {
+    "setup": "npx playwright install chromium",
+    "test": "echo \"No tests yet\" && exit 0",
+    "lint": "echo \"No linter configured\" && exit 0"
+  },
+  "keywords": [
+    "browser",
+    "automation",
+    "playwright",
+    "scraping",
+    "screenshot",
+    "ai-vision",
+    "stealth",
+    "openclaw",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "playwright": "^1.50.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/lobster-browser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/lobster-browser/issues"
+  },
+  "homepage": "https://github.com/yourusername/lobster-browser#readme"
+}
